@@ -30,7 +30,7 @@ const Navbar = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 text-primary-foreground text-xl">
             <div className="w-8 h-8 bg-primary-foreground rounded-lg flex items-center justify-center">
-              <BookOpen className="w-5 h-5 text-violet-600" />
+              <BookOpen className="w-5 h-5 text-primary" />
             </div>
             <span style={{ fontFamily: "'Oleo Script', cursive" }} className="font-bold text-2xl">
               LocalBridge
