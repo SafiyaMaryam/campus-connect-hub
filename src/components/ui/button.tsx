@@ -17,7 +17,7 @@ const buttonVariants = cva(
         link: "text-primary underline-offset-4 hover:underline",
         success: "bg-success text-success-foreground hover:bg-success/90 shadow-md hover:shadow-lg hover:-translate-y-0.5",
         danger: "bg-danger text-danger-foreground hover:bg-danger/90 shadow-md hover:shadow-lg hover:-translate-y-0.5",
-        hero: "bg-success text-success-foreground text-lg px-8 py-4 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300",
+        hero: "bg-accent text-accent-foreground font-bold text-lg px-8 py-4 shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300",
       },
       size: {
         default: "h-10 px-4 py-2",

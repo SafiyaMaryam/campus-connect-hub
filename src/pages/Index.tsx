@@ -33,7 +33,7 @@ const Index = () => {
       <Navbar />
 
       {/* Hero Section */}
-      <section className="gradient-hero pt-32 pb-20 px-4 bg-cyan-200">
+      <section className="gradient-hero pt-32 pb-20 px-4">
         <div className="container mx-auto text-center">
           <div className="animate-fade-in">
             <h1 className="text-4xl md:text-6xl font-extrabold text-primary-foreground mb-6 leading-tight">

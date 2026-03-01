@@ -80,14 +80,14 @@ const sampleEvents: Event[] = [
 
 const getCategoryColor = (category: string) => {
   const colors: Record<string, string> = {
-    Technology: 'bg-blue-500',
-    Academic: 'bg-green-500',
-    Competition: 'bg-orange-500',
-    Cultural: 'bg-purple-500',
-    Career: 'bg-cyan-500',
-    Sports: 'bg-red-500',
+    Technology: 'bg-primary',
+    Academic: 'bg-success',
+    Competition: 'bg-accent text-accent-foreground',
+    Cultural: 'bg-primary/80',
+    Career: 'bg-success/80',
+    Sports: 'bg-danger',
   };
-  return colors[category] || 'bg-gray-500';
+  return colors[category] || 'bg-muted';
 };
 
 const Events = () => {
